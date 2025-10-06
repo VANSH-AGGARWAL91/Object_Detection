@@ -1,0 +1,6 @@
+graphsurgeon==0.4.5
+numpy==1.19.4
+pkg-resources==0.0.0
+scipy==0.19.1
+tensorrt==8.2.1.8
+uff==0.6.9
